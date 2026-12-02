@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "bluefile_b3": "b3:3b5f55f37397dd78d8a9c7db2ebee2b17d303cad98a9ff212d86e3c10cb5c846",
+  "bluefile_b3": "b3:3e8ee820350e78f97fe30c9ec760d413a3adca5474e130dc518c1bb523bcbd16",
   "manifest": {
     "schema": 1,
     "name": "bidama-mitoshi",
@@ -13,7 +13,15 @@
     ],
     "runs": {},
     "tools": [],
-    "checks": {},
+    "checks": {
+      "heni-mutations": {
+        "file": "gen/heni-gate.b",
+        "inputs": [
+          "bidamas",
+          "heni"
+        ]
+      }
+    },
     "apps": {},
     "catalog": "bidamas/CATALOG.md",
     "coverage": "gen/test-beside.b"
