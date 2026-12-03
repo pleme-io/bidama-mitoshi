@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "bluefile_b3": "b3:3e8ee820350e78f97fe30c9ec760d413a3adca5474e130dc518c1bb523bcbd16",
+  "bluefile_b3": "b3:96e7a9cae9f6a8f0a654e31f43e7fdadb1ce6e1ae398954811031488d7099431",
   "manifest": {
     "schema": 1,
     "name": "bidama-mitoshi",
@@ -19,7 +19,8 @@
         "inputs": [
           "bidamas",
           "heni"
-        ]
+        ],
+        "stage": "ci"
       }
     },
     "apps": {},
